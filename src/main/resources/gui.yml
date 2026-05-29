@@ -1,0 +1,62 @@
+# BetterRTP GUI Configuration
+# This GUI opens when a player types /rtp
+
+GUI:
+  Enabled: true
+  Title: "&8&lRandom Teleport"
+  Size: 27 # 9, 18, 27, 36, 45, 54
+
+Items:
+  Overworld:
+    Slot: 11
+    Material: GRASS_BLOCK
+    Name: "&a&lOverworld"
+    Lore:
+      - "&7Random teleport to the overworld"
+      - ""
+      - "&eClick to teleport!"
+    World: "world"
+    RequireVisited: false
+
+  Nether:
+    Slot: 13
+    Material: NETHERRACK
+    Name: "&c&lNether"
+    Lore:
+      - "&7Random teleport to the nether"
+      - ""
+      - "&cRequires: &7Visit the Nether once"
+      - ""
+      - "&eClick to teleport!"
+    World: "world_nether"
+    RequireVisited: true
+    # Player must have been in this world at least once before they can RTP there
+    VisitedDeniedLore:
+      - "&7Random teleport to the nether"
+      - ""
+      - "&c&lLOCKED"
+      - "&7You must visit the Nether first!"
+
+  End:
+    Slot: 15
+    Material: END_STONE
+    Name: "&5&lThe End"
+    Lore:
+      - "&7Random teleport to the end"
+      - ""
+      - "&cRequires: &7Visit the End once"
+      - ""
+      - "&eClick to teleport!"
+    World: "world_the_end"
+    RequireVisited: true
+    VisitedDeniedLore:
+      - "&7Random teleport to the end"
+      - ""
+      - "&c&lLOCKED"
+      - "&7You must visit the End first!"
+
+# Fill empty slots with this item (set Material to AIR to disable)
+Filler:
+  Enabled: true
+  Material: BLACK_STAINED_GLASS_PANE
+  Name: " "
